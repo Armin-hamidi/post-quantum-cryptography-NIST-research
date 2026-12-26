@@ -1,0 +1,10 @@
+algorithm,roundtrip,negative
+ML-KEM-512,pass,pass
+ML-KEM-768,pass,pass
+ML-KEM-1024,pass,pass
+ML-DSA-44,pass,pass
+ML-DSA-65,pass,pass
+ML-DSA-87,pass,pass
+SLH-DSA-SHA2-128f,pass,pass
+ED25519,pass,pass
+RSA,pass,pass

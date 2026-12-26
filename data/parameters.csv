@@ -1,0 +1,21 @@
+algorithm,primitive,nist_category,public_bytes,private_bytes,output_bytes,shared_secret_bytes,source
+ML-KEM-512,KEM,1,800,1632,768,32,FIPS 203 Table 3
+ML-KEM-768,KEM,3,1184,2400,1088,32,FIPS 203 Table 3
+ML-KEM-1024,KEM,5,1568,3168,1568,32,FIPS 203 Table 3
+ML-DSA-44,Signature,2,1312,2560,2420,,FIPS 204 Table 2
+ML-DSA-65,Signature,3,1952,4032,3309,,FIPS 204 Table 2
+ML-DSA-87,Signature,5,2592,4896,4627,,FIPS 204 Table 2
+SLH-DSA-SHA2-128s,Signature,1,32,64,7856,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHA2-128f,Signature,1,32,64,17088,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHA2-192s,Signature,3,48,96,16224,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHA2-192f,Signature,3,48,96,35664,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHA2-256s,Signature,5,64,128,29792,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHA2-256f,Signature,5,64,128,49856,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHAKE-128s,Signature,1,32,64,7856,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHAKE-128f,Signature,1,32,64,17088,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHAKE-192s,Signature,3,48,96,16224,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHAKE-192f,Signature,3,48,96,35664,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHAKE-256s,Signature,5,64,128,29792,,FIPS 205 Table 2; private key 4n
+SLH-DSA-SHAKE-256f,Signature,5,64,128,49856,,FIPS 205 Table 2; private key 4n
+ED25519,Signature,,32,32,64,,RFC 8032; classical
+RSA,Signature,,,,384,,RSA-3072 PSS; classical

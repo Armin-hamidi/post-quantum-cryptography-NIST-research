@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the original NIST standards when using the material."
+title: "Cryptography after the quantum transition: NIST PQC research and reproducible labs"
+authors:
+  - name: "Armin-hamidi repository contributors"
+version: "1.0.0"
+date-released: 2026-12-26
+repository-code: "https://github.com/Armin-hamidi/post-quantum-cryptography-NIST-research"
+type: software
